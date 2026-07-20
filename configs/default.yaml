@@ -1,0 +1,51 @@
+data:
+  dir: "data"
+  img_size: 224
+  num_workers: 0
+  augmentation:
+    random_flip: true
+    random_rotation: 15
+    color_jitter:
+      brightness: 0.3
+      contrast: 0.3
+      saturation: 0.2
+
+training:
+  epochs: 15
+  batch_size: 32
+  lr: 0.0001
+  weight_decay: 0.0001
+  scheduler: "cosine"
+
+models:
+  - name: "DeiT-Small"
+    timm_id: "deit_small_patch16_224"
+    family: "Transformer"
+    paper: "Touvron et al. 2021"
+
+  - name: "ViT-Small"
+    timm_id: "vit_small_patch16_224"
+    family: "Transformer"
+    paper: "Dosovitskiy et al. 2020"
+
+  - name: "Swin-Tiny"
+    timm_id: "swin_tiny_patch4_window7_224"
+    family: "Transformer"
+    paper: "Liu et al. 2021"
+
+  - name: "ResNet-50"
+    timm_id: "resnet50"
+    family: "CNN"
+    paper: "He et al. 2016"
+
+  - name: "EfficientNet-B0"
+    timm_id: "efficientnet_b0"
+    family: "CNN"
+    paper: "Tan & Le 2019"
+
+paths:
+  checkpoints: "checkpoints"
+  results: "results"
+  runs: "runs"
+
+seed: 42

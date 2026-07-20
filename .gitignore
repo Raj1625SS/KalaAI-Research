@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+.env
+
+# Dataset
+data/
+
+# Checkpoints
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+# Logs
+runs/
+logs/
+*.log
+
+# Results (keep only if you don't want plots)
+results/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
