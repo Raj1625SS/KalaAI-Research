@@ -1,32 +1,60 @@
+# =========================
 # Python
+# =========================
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]
+*.so
 
-# Virtual environment
+# =========================
+# Virtual Environment
+# =========================
 venv/
 .env
+.venv/
 
+# =========================
 # Dataset
+# =========================
 data/
 
-# Checkpoints
+# =========================
+# Model Checkpoints
+# =========================
 checkpoints/
 *.pth
 *.pt
 *.ckpt
+*.onnx
 
-# Logs
+# =========================
+# TensorBoard & Logs
+# =========================
 runs/
 logs/
 *.log
 
-# Results (keep only if you don't want plots)
-results/
+# =========================
+# Cache
+# =========================
+.cache/
+.pytest_cache/
 
+# =========================
 # VS Code
+# =========================
 .vscode/
 
-# OS files
+# =========================
+# Operating System
+# =========================
 .DS_Store
 Thumbs.db
+
+# =========================
+# Keep Results
+# =========================
+# (Do NOT ignore the entire results folder)
+# Only ignore large model files inside it.
+results/**/*.pth
+results/**/*.pt
+results/**/*.ckpt
