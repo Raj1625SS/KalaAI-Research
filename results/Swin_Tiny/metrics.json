@@ -1,0 +1,40 @@
+{
+    "model_name": "Swin-Tiny",
+    "accuracy": 90.2,
+    "precision_macro": 87.63,
+    "recall_macro": 89.51,
+    "f1_macro": 88.19,
+    "f1_weighted": 90.62,
+    "confusion_matrix": [
+        [
+            7,
+            1,
+            0,
+            0
+        ],
+        [
+            1,
+            8,
+            0,
+            0
+        ],
+        [
+            0,
+            2,
+            22,
+            0
+        ],
+        [
+            1,
+            0,
+            0,
+            9
+        ]
+    ],
+    "class_names": [
+        "gamthi",
+        "kalamkari",
+        "mughal",
+        "sanganeri"
+    ]
+}

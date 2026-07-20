@@ -1,0 +1,6 @@
+Model,Family,Paper,Params_M,Best_Val_Acc,Best_Epoch,Test_Acc,F1_Macro,Precision,Recall,Train_Time_s
+DeiT-Small,Transformer,Touvron et al. 2021,21.7,91.43,5,84.31,81.53,80.93,82.85,145.1
+ViT-Small,Transformer,Dosovitskiy et al. 2020,21.7,88.57,12,92.16,91.37,92.38,90.56,145.0
+Swin-Tiny,Transformer,Liu et al. 2021,27.5,94.29,6,90.2,88.19,87.63,89.51,275.3
+ResNet-50,CNN,He et al. 2016,23.5,50.0,3,45.1,15.54,11.5,23.96,206.4
+EfficientNet-B0,CNN,Tan & Le 2019,4.0,65.71,11,68.63,67.79,66.43,71.81,158.4

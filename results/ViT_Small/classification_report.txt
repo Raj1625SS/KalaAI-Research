@@ -1,0 +1,12 @@
+Model: ViT-Small
+============================================================
+              precision    recall  f1-score   support
+
+      gamthi       0.88      0.88      0.88         8
+   kalamkari       1.00      0.89      0.94         9
+      mughal       0.92      0.96      0.94        24
+   sanganeri       0.90      0.90      0.90        10
+
+    accuracy                           0.92        51
+   macro avg       0.92      0.91      0.91        51
+weighted avg       0.92      0.92      0.92        51

@@ -1,0 +1,40 @@
+{
+    "model_name": "ResNet-50",
+    "accuracy": 45.1,
+    "precision_macro": 11.5,
+    "recall_macro": 23.96,
+    "f1_macro": 15.54,
+    "f1_weighted": 29.25,
+    "confusion_matrix": [
+        [
+            0,
+            0,
+            8,
+            0
+        ],
+        [
+            0,
+            0,
+            9,
+            0
+        ],
+        [
+            0,
+            1,
+            23,
+            0
+        ],
+        [
+            0,
+            0,
+            10,
+            0
+        ]
+    ],
+    "class_names": [
+        "gamthi",
+        "kalamkari",
+        "mughal",
+        "sanganeri"
+    ]
+}
